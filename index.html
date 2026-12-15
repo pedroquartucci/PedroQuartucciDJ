@@ -63,9 +63,9 @@
   /* PORTADA */
   .hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:120px 24px 90px;
     background:radial-gradient(900px 600px at 50% 0%,#6a0808 0%,transparent 70%),linear-gradient(#2a0303,#120505)}
-  .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:.9;mix-blend-mode:luminosity}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(42,3,3,.3),rgba(42,3,3,.55) 55%,var(--bg));z-index:2}
-  .smoke{position:absolute;border-radius:50%;filter:blur(70px);background:rgba(140,20,20,.5);z-index:1;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+  .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:1;filter:brightness(1.12) contrast(1.06);mix-blend-mode:luminosity}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(42,3,3,.08),rgba(42,3,3,.28) 60%,var(--bg));z-index:2}
+  .smoke{position:absolute;border-radius:50%;filter:blur(70px);background:rgba(140,20,20,.22);z-index:1;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
   .smoke.a{width:520px;height:320px;left:-8%;bottom:-6%}
   .smoke.b{width:620px;height:340px;right:-12%;bottom:8%;animation-delay:-7s;animation-duration:22s}
   .smoke.c{width:420px;height:260px;left:35%;bottom:-12%;background:rgba(255,255,255,.07);animation-delay:-3s}
